@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "crimson-md",
+  "version": "1.0.0",
+  "description": "Your agent opens Markdown files in the crimson.md app, waits while you edit them, and makes PDF, Word, HTML, EPUB, and PNG files. Needs the free desktop app.",
+  "author": {
+    "name": "Otar Chekurishvili",
+    "email": "hello@crimson.md",
+    "url": "https://crimson.md"
+  },
+  "homepage": "https://crimson.md",
+  "repository": "https://github.com/otar/crimson-plugins",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "editor",
+    "pdf",
+    "export",
+    "docx",
+    "epub",
+    "plan",
+    "review"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "crimson.md",
+        "shortDescription": "Show, edit, export Markdown",
+        "longDescription": "Coding agents write plans, specs, and reports in Markdown. With this plugin, your agent opens such a file in the crimson.md app on your computer. It can wait while you edit the text, and then it continues with your version. It can also make a PDF, Word, HTML, EPUB, or PNG file of the document.\n\nYou need the free crimson.md desktop app for Mac, Windows, or Linux, and its crimson command. The plugin does not work in cloud sessions, because the app needs a screen.",
+        "developerName": "Otar Chekurishvili",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://crimson.md",
+        "supportURL": "https://crimson.md/help",
+        "privacyPolicyURL": "https://crimson.md/privacy",
+        "termsOfServiceURL": "https://crimson.md/terms",
+        "defaultPrompt": [
+          "Show me the plan in crimson.md.",
+          "Let me edit the spec before you start.",
+          "Make a PDF of report.md."
+        ],
+        "brandColor": "#DC143C",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

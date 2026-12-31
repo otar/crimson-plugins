@@ -1,0 +1,29 @@
+{
+  "name": "crimson-md",
+  "displayName": "crimson.md",
+  "version": "1.0.0",
+  "description": "Your agent opens Markdown files in the crimson.md app, waits while you edit them, and makes PDF, Word, HTML, EPUB, and PNG files. Needs the free desktop app.",
+  "author": {
+    "name": "Otar Chekurishvili",
+    "email": "hello@crimson.md",
+    "url": "https://crimson.md"
+  },
+  "homepage": "https://crimson.md",
+  "repository": "https://github.com/otar/crimson-plugins",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "editor",
+    "pdf",
+    "export",
+    "docx",
+    "epub",
+    "plan",
+    "review"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://crimson.md/help/terminal-command",
+  "supportUrl": "https://crimson.md/help",
+  "privacyPolicyUrl": "https://crimson.md/privacy",
+  "termsOfServiceUrl": "https://crimson.md/terms"
+}
