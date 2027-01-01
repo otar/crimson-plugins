@@ -26,5 +26,5 @@ To show a document without waiting, use the `show` skill.
 ## If the Command Fails
 
 - **`crimson` is not found.** The user needs the free crimson.md app for Mac, Windows, or Linux, and its command. Give them this link: https://crimson.md/help/terminal-command. Do not install the app yourself. Tell them the path of the file, so that they can edit it in a different way.
-- **The sandbox blocks the command.** Ask the user for permission to run it outside the sandbox.
+- **The sandbox blocks the command.** Leave the sandbox on. Tell the user that the app did not open, and give them the path of the file. They can open the file in the app themselves. Ask them to tell you when they are done, and then continue with step 5.
 - **There is no screen.** The command does not work in a cloud session, on a server, or through SSH. Tell the user, and do not try again.

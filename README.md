@@ -74,7 +74,7 @@ The plugin sends nothing to a server, and the crimson.md app keeps your document
 ## If It Does Not Work
 
 - The agent says that it cannot find `crimson`: open the app, and select **Install the crimson command** in the **File** menu. Then start a new terminal window and a new session of the agent.
-- The command stops with an error in the sandbox of the agent: permit the agent to run `crimson` outside the sandbox.
+- The sandbox of the agent blocks the command: leave the sandbox on, and open the file in crimson.md yourself. The app can also export it, with the **Export** menu.
 
 You can write to [hello@crimson.md](mailto:hello@crimson.md) if you have a question or find a problem.
 
