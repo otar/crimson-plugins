@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "crimson-md",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your agent opens Markdown files in the crimson.md app, waits while you edit them, and makes PDF, Word, HTML, EPUB, and PNG files. Needs the free desktop app.",
   "author": {
     "name": "Otar Chekurishvili",

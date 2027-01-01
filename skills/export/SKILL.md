@@ -21,5 +21,5 @@ The formats are `pdf`, `html`, `docx`, `epub`, and `png`. The new file goes into
 ## If the Command Fails
 
 - **`crimson` is not found.** The user needs the free crimson.md app for Mac, Windows, or Linux, and its command. Give them this link: https://crimson.md/help/terminal-command. Do not install the app yourself.
-- **The sandbox blocks the command.** Ask the user for permission to run it outside the sandbox.
+- **The sandbox blocks the command.** Leave the sandbox on. Tell the user that there is no new file, and give them the path of the Markdown file. They can open it in the app and use the **Export** menu.
 - **There is no screen.** The command does not work in a cloud session, on a server, or through SSH. Tell the user, and do not try again.
